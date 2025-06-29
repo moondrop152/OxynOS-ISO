@@ -1,5 +1,5 @@
 # OxynOS-ISO
-Benvenuto nella repository ufficiale di OxynOS Dev!  
+Benvenuto nella repository ufficiale di OxynOS!  
 Qui puoi trovare la ISO pronta per l’installazione del sistema operativo OxynOS.
 L'installazione include già una licenza integrata, quindi durante l’installazione non ti verrà chiesto di inserire un product key, non è quindi necessario alcun intervento manuale per l’attivazione, che avviene automaticamente.
 
